@@ -9,7 +9,7 @@ class Smassh < Formula
 
   depends_on "python@3.12"
 
-  install do
+  def install
     virtualenv = virtualenv_create(libexec, "python3.12")
     virtualenv.pip_install_and_link buildpath
   end
